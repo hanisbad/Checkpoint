@@ -1,0 +1,6 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <title>Checkpoint</title>
+  <rect x="16" y="16" width="480" height="480" rx="121" fill="#115CD6"/>
+  <path d="M369 159a145 145 0 1 0 0 194" fill="none" stroke="#fff" stroke-width="62" stroke-linecap="round"/>
+  <circle cx="261" cy="256" r="51" fill="#FFCF50"/>
+</svg>
